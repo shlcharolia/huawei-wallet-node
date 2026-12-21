@@ -1,0 +1,25 @@
+{
+  "name": "huawei-wallet-node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "node --test",
+    "start": "node --env-file-if-exists=.env index.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shlcharolia/huawei-wallet-node.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shlcharolia/huawei-wallet-node/issues"
+  },
+  "homepage": "https://github.com/shlcharolia/huawei-wallet-node#readme",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
